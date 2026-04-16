@@ -10,23 +10,23 @@ z2
 cModel Technology
 dC:/intelFPGA/20.1
 vtestbench
-Z0 !s110 1775789919
+Z0 !s110 1776304847
 !i10b 1
-!s100 :6>bcQM3UH^MdOX^oBU2A0
+!s100 1a0nWMo[5m?^;FNDgWf9;0
 Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
-IQ8FT6S5ZO@XTTgHCSmHDi3
+Im6c8zPK0<6nn[DWI[M7E73
 Z2 VDg1SIo80bB@j0V0VzS_@n1
 Z3 dC:/Users/evang/Downloads/FPGA_demo/T09/demo1_xor
-w1775789623
+w1776304029
 8C:/Users/evang/Downloads/FPGA_demo/T09/demo1_xor/testbench.v
 FC:/Users/evang/Downloads/FPGA_demo/T09/demo1_xor/testbench.v
-!i122 2
+!i122 8
 L0 3 25
 Z4 OV;L;2020.1;71
 r1
 !s85 0
 31
-Z5 !s108 1775789919.000000
+Z5 !s108 1776304847.000000
 !s107 C:/Users/evang/Downloads/FPGA_demo/T09/demo1_xor/testbench.v|
 !s90 -reportprogress|300|-work|work|-stats=none|C:/Users/evang/Downloads/FPGA_demo/T09/demo1_xor/testbench.v|
 !i113 1
@@ -35,16 +35,16 @@ Z7 tCvgOpt 0
 vxor_gate
 R0
 !i10b 1
-!s100 5=JBV`D5HL9jQ@mnYQTPO2
+!s100 L5DbTO8kL56Un@T<3C7NI3
 R1
-IK[LghT9HR[D_jReLJR4<M1
+I]21mK>liAz8ZfV?<6jfmD2
 R2
 R3
-w1775788736
+w1776304777
 8C:/Users/evang/Downloads/FPGA_demo/T09/demo1_xor/xor_gate.v
 FC:/Users/evang/Downloads/FPGA_demo/T09/demo1_xor/xor_gate.v
-!i122 3
-L0 14 19
+!i122 9
+L0 14 11
 R4
 r1
 !s85 0
